@@ -1,0 +1,6 @@
+{
+  "event_type": "machine_breakdown",
+  "machine_id": "M2",
+  "start_time_hours": 10,
+  "duration_hours": 3
+}

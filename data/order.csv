@@ -1,0 +1,7 @@
+order_id,product_id,quantity,due_date_days,penalty_per_day
+O1,P1,30,3,2000
+O2,P2,20,4,1500
+O3,P3,25,5,2500
+O4,P4,15,6,3000
+O5,P1,10,2,5000
+O6,P2,12,7,1000

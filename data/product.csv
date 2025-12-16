@@ -1,0 +1,5 @@
+product_id,route,processing_time_M1,processing_time_M2,processing_time_M3,setup_time_hours
+P1,M1>M2,2,3,,0.5
+P2,M1>M3,3,,2,0.5
+P3,M2>M3,,4,1,0.5
+P4,M1>M2>M3,1,2,2,0.5
